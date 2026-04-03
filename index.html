@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل مجتمع جمعية ربى الطفولة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; background-color: #f6f0f8; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; color: #4a148c; text-align: right; }
+        .container { background-color: #fff; width: 100%; max-width: 500px; border-radius: 25px; box-shadow: 0 15px 40px rgba(74, 20, 140, 0.1); overflow: hidden; border-top: 10px solid #6a1b9a; }
+        
+        /* هنا سر التوسط: جعلنا الهيدر كله سنتر */
+        .header-image { width: 100%; background: linear-gradient(135deg, #4a148c 0%, #009688 100%); padding: 30px 0; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        
+        /* تعديل الشعار ليكون في الوسط تماماً */
+        .header-image img { width: 120px; height: auto; border-radius: 15px; background: white; padding: 10px; margin-bottom: 15px; border: 4px solid #fff; box-shadow: 0 5px 15px rgba(0,0,0,0.1); display: block; }
+        
+        .header-image h1 { font-size: 1.6em; margin: 0; font-weight: bold; color: white; width: 100%; text-align: center; }
+        .content { padding: 30px; }
+        
+        .info-section { background-color: #f9f6fa; border: 1px solid #f1e9f3; border-radius: 188px; border-radius: 18px; padding: 20px; margin-bottom: 25px; }
+        .info-title { color: #6a1b9a; font-weight: bold; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.1em; text-align: center; }
+        .info-title span { margin-left: 10px; font-size: 1.3em; }
+        .info-list { list-style: none; padding: 0; margin: 0 auto; display: inline-block; text-align: right; }
+        .info-list li { margin-bottom: 12px; display: flex; align-items: center; font-size: 0.95em; color: #555; }
+        .info-list li::before { content: "✨"; margin-left: 10px; }
+        .community-footer { text-align: center; font-weight: bold; color: #00897b; margin-top: 15px; font-size: 0.9em; border-top: 1px solid #eee; padding-top: 10px; }
+
+        .note-women { background-color: #fff3f3; color: #d32f2f; padding: 12px; border-radius: 10px; text-align: center; font-size: 0.9em; font-weight: bold; margin-bottom: 20px; border: 1px dashed #ffcdd2; }
+
+        .form-group { text-align: right; margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; color: #4a148c; }
+        input, select { width: 100%; padding: 14px; border: 2px solid #eee; border-radius: 12px; box-sizing: border-box; font-family: 'Tajawal', sans-serif; transition: 0.3s; outline: none; text-align: right; }
+        input:focus, select:focus { border-color: #9c27b0; background-color: #fdfaff; }
+        
+        .submit-btn { width: 100%; padding: 18px; border: none; border-radius: 12px; font-size: 1.1em; font-weight: bold; cursor: pointer; transition: 0.3s; color: white; background: linear-gradient(135deg, #6a1b9a 0%, #00897b 100%); margin-top: 10px; font-family: 'Tajawal', sans-serif; }
+        #success-page { display: none; padding: 50px 30px; text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="form-page">
+        <div class="header-image">
+            <img src="https://i.ibb.co/8LHSYXhh/image.png" alt="شعار جمعية ربى الطفولة">
+            <h1>جمعية ربى الطفولة</h1>
+        </div>
+        
+        <div class="content">
+            <div class="info-section">
+                <div class="info-title"><span>🌟</span> نرحب بك في مجتمع ربى الطفولة</div>
+                <p style="text-align: center; font-weight: bold; color: #6a1b9a; margin-bottom: 10px;">ماهو مجتمع ربى التربوي؟</p>
+                <p style="text-align: center; font-size: 0.9em; margin-bottom: 10px;">مجتمع يحتوي على كل مايهم الأم المربية من:</p>
+                <div style="display: flex; justify-content: center;">
+                    <ul class="info-list">
+                        <li>لقاءات تثقيفية وأمسيات</li>
+                        <li>رسائل تربوية وفيديوات قصيرة</li>
+                        <li>مشكلات وحلول</li>
+                        <li>وأكثر من ذلك</li>
+                    </ul>
+                </div>
+                <div class="community-footer">تجدونه في مجتمع ربى التربوي</div>
+            </div>
+
+            <div class="note-women">ملاحظة: المجتمع خاص بالنساء</div>
+            
+            <p style="text-align: center; color: #666; font-size: 0.9em; margin-bottom: 20px;">فضلا قومي بتعبئة الاستمارة ليسهل عليك الانضمام إلى المجتمع</p>
+
+            <form id="regForm">
+                <div class="form-group">
+                    <label>الاسم الثلاثي</label>
+                    <input type="text" name="name" placeholder="أدخلي اسمك الثلاثي" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>بلد الإقامة</label>
+                    <select name="country" required>
+                        <option value="">اختر البلد</option>
+                        <option value="السعودية">السعودية</option>
+                        <option value="الكويت">الكويت</option>
+                        <option value="الإمارات">الإمارات</option>
+                        <option value="قطر">قطر</option>
+                        <option value="عمان">عمان</option>
+                        <option value="البحرين">البحرين</option>
+                        <option value="أخرى">أخرى</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>رقم الجوال</label>
+                    <input type="tel" name="phone" placeholder="5xxxxxxxx" required>
+                </div>
+                
+                <input type="hidden" name="gender" value="أنثى">
+                
+                <button type="submit" id="submitBtn" class="submit-btn">انضمي إلى المجتمع</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="success-page">
+        <div style="font-size: 4em; color: #6a1b9a; margin-bottom: 20px;">✓</div>
+        <h2>نورتِ مجتمع ربى الطفولة!</h2>
+        <p>وصلنا طلبك بكل مودة، وقريباً نواصل رحلتنا سوا.</p>
+        <p style="color: #999; font-size: 0.8em; margin-top: 30px;">جمعية ربى الطفولة - جدة</p>
+    </div>
+</div>
+
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwwBIVWzZuoYfCYg_6U4JH7bF6Z7Yeo5zifN4-pTb4LrQod08Ls5h-S-IsOMtnyum59/exec';
+    const form = document.getElementById('regForm');
+    const btn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        btn.disabled = true;
+        btn.innerText = 'جاري الإرسال...';
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                document.getElementById('form-page').style.display = 'none';
+                document.getElementById('success-page').style.display = 'block';
+            })
+            .catch(error => {
+                alert('حدث خطأ، حاولي مرة أخرى');
+                btn.disabled = false;
+                btn.innerText = 'انضمي إلى المجتمع';
+            });
+    });
+</script>
+</body>
+</html>
